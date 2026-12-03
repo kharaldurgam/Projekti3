@@ -15,7 +15,7 @@ A simple single-page web application built with **jQuery** and **Bootstrap 5** t
 
 ---
 ## Use of Artificial Intelligence (Tekoälyn käyttö)
-* ** Project Idea
-* ** Search Public API
+*  Project Idea
+*  Search Public API
 
 --
