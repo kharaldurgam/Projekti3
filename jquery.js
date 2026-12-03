@@ -7,7 +7,6 @@ $(document).ready(function () {
   function loadAdvice() {
     // jQuery Effect: slide box up
     $('#box').slideUp(200, function () {
-
       // jQuery AJAX: get JSON from free API
       $.getJSON(`https://api.adviceslip.com/advice?t=${Date.now()}`)
         .done(function (res) {
@@ -23,7 +22,6 @@ $(document).ready(function () {
           $('#num').text('');
           $('#box').slideDown(300);
         });
-
     });
   }
 });
