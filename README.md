@@ -18,4 +18,5 @@ A simple single-page web application built with **jQuery** and **Bootstrap 5** t
 *  Project Idea
 *  Search Public API
 
---
+
+---
