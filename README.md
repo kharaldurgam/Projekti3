@@ -4,7 +4,7 @@
 A simple single-page web application built with **jQuery** and **Bootstrap 5** that fetches and displays random pieces of advice from a public REST API.
 
 ## Project Links
-* **Live Application :** 
+* **Live Application :** https://kharaldurgam.github.io/Projekti3/
 * **GitHub Repository:** https://github.com/kharaldurgam/Projekti3
 
 ---
