@@ -5,7 +5,7 @@ A simple single-page web application built with **jQuery** and **Bootstrap 5** t
 
 ## Project Links
 * **Live Application :** 
-* **GitHub Repository:** 
+* **GitHub Repository:** https://github.com/kharaldurgam/Projekti3
 
 ---
 
