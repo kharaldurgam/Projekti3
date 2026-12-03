@@ -6,3 +6,10 @@ A simple single-page web application built with **jQuery** and **Bootstrap 5** t
 ## Project Links
 * **Live Application :** 
 * **GitHub Repository:** 
+
+---
+
+## Sources & References
+* Advice Slip JSON API. Accessed December 2026. https://api.adviceslip.com/
+* Bootstrap. 2026. Bootstrap v5.3 Documentation. Accessed December 2026. https://getbootstrap.com/docs/5.3/
+* OpenJS Foundation. 2026. jQuery API Documentation. Accessed December 2026. https://api.jquery.com/
